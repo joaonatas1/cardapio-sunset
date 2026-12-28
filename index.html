@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cardápio Sunset Tourinhos</title>
+<meta name="claude:search" content="Cardápio online do Sunset Tourinhos, com a logo no topo e seções de Cocktails a sua maneira, Food, Beer e Sem álcool, com preços. Mostra o Cocktails por Natas a 45, o Ceviche de peixe branco a 49, as cervejas Heineken e Stella Pure Gold a 22 e as bebidas sem álcool a 10. Visual escuro e dourado, pensado para ler no celular.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Plano: fundo preto da logo, dourado do sol e texto creme, uma coluna centrada com seções e preços */
+:root {
+  --bg: #000000;
+  --ink: #F4EFE6;
+  --muted: #9A9283;
+  --gold: #F6B33A;
+  --sans: Montserrat, "Helvetica Neue", Arial, sans-serif;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+body {
+  font-family: var(--sans);
+  text-transform: uppercase;
+  line-height: 1.5;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+.hero {
+  display: flex;
+  justify-content: center;
+  padding: clamp(40px, 8vw, 72px) 24px 0;
+}
+
+.logo {
+  display: block;
+  width: min(440px, 82vw);
+  height: auto;
+}
+
+.menu {
+  width: min(560px, 100%);
+  margin: 0 auto;
+  padding: clamp(40px, 7vw, 64px) 24px 56px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.menu-list {
+  list-style: none;
+}
+
+.item {
+  padding: 22px 0;
+}
+
+.item-row {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+}
+
+.name {
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: clamp(1.25rem, 4vw, 1.5rem);
+  line-height: 1.2;
+}
+
+.flag {
+  display: inline-block;
+  width: 1.08em;
+  height: 0.72em;
+  vertical-align: baseline;
+}
+
+.leader {
+  flex: 1;
+  min-width: 20px;
+  border-bottom: 1px dotted var(--muted);
+  transform: translateY(-0.3em);
+}
+
+.price {
+  font-weight: 600;
+  font-size: 1.05rem;
+  letter-spacing: 0.02em;
+  color: var(--gold);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.group {
+  margin-top: 48px;
+}
+
+.group-head {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  padding-bottom: 12px;
+}
+
+.group-title {
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.sub {
+  list-style: none;
+}
+
+.sub li {
+  padding: 16px 0;
+  font-weight: 600;
+  font-size: clamp(1.25rem, 4vw, 1.5rem);
+  line-height: 1.2;
+}
+
+.subtitle {
+  margin-top: 6px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  color: var(--muted);
+}
+
+.footer {
+  padding: 0 24px 40px;
+  text-align: center;
+  font-size: 0.72rem;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+@media (max-width: 480px) {
+  .hero { padding-top: 40px; }
+  .menu { padding: 32px 20px 48px; }
+  .footer { padding: 0 20px 32px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <img class="logo" src="logo.png" alt="Sunset Tourinhos" width="819" height="366">
+</header>
+
+<main class="menu">
+  <h1 class="sr-only">Cardápio</h1>
+  <section class="group">
+    <div class="group-head">
+      <h2 class="group-title">Cocktails a sua maneira</h2>
+    </div>
+    <ul class="menu-list">
+      <li class="item">
+        <div class="item-row">
+          <span class="name">Cocktails por Natas <svg class="flag" role="img" aria-label="Bandeira da União Europeia" viewBox="-405 -270 810 540"><rect x="-405" y="-270" width="810" height="540" fill="#003399"/><defs><path id="eu-star" fill="#FFCC00" d="M0-30L7.05-9.71 28.53-9.27 11.41 3.71 17.63 24.27 0 12-17.63 24.27-11.41 3.71-28.53-9.27-7.05-9.71Z"/></defs><use href="#eu-star" x="0" y="-180"/><use href="#eu-star" x="90" y="-155.88"/><use href="#eu-star" x="155.88" y="-90"/><use href="#eu-star" x="180" y="0"/><use href="#eu-star" x="155.88" y="90"/><use href="#eu-star" x="90" y="155.88"/><use href="#eu-star" x="0" y="180"/><use href="#eu-star" x="-90" y="155.88"/><use href="#eu-star" x="-155.88" y="90"/><use href="#eu-star" x="-180" y="0"/><use href="#eu-star" x="-155.88" y="-90"/><use href="#eu-star" x="-90" y="-155.88"/></svg></span>
+          <span class="leader" aria-hidden="true"></span>
+          <span class="price">45</span>
+        </div>
+        <p class="subtitle">Tenha um drink personalizado feito na hora</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="group">
+    <div class="group-head">
+      <h2 class="group-title">Food</h2>
+    </div>
+    <ul class="menu-list">
+      <li class="item">
+        <div class="item-row">
+          <span class="name">Ceviche de peixe branco</span>
+          <span class="leader" aria-hidden="true"></span>
+          <span class="price">49</span>
+        </div>
+        <p class="subtitle">peixe que derrete na boca, com tempero envolvente, servido com pipoca para uma combinação inesquecível</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="group">
+    <div class="group-head">
+      <h2 class="group-title">Beer</h2>
+      <span class="leader" aria-hidden="true"></span>
+      <span class="price">22</span>
+    </div>
+    <ul class="sub">
+      <li>Heineken</li>
+      <li>Stella Pure Gold</li>
+    </ul>
+  </section>
+
+  <section class="group">
+    <div class="group-head">
+      <h2 class="group-title">Sem álcool</h2>
+    </div>
+    <ul class="menu-list">
+      <li class="item">
+        <div class="item-row">
+          <span class="name">Água c/s gás</span>
+          <span class="leader" aria-hidden="true"></span>
+          <span class="price">10</span>
+        </div>
+      </li>
+      <li class="item">
+        <div class="item-row">
+          <span class="name">Refrigerente</span>
+          <span class="leader" aria-hidden="true"></span>
+          <span class="price">14</span>
+        </div>
+        <p class="subtitle">tradicional / zero</p>
+      </li>
+    </ul>
+  </section>
+</main>
+
+<footer class="footer">Sunset Tourinhos</footer>
+</body>
+</html>
